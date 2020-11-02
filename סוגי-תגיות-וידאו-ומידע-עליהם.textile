@@ -1,0 +1,5 @@
+שפת CSHTML
+מאפשרת להציג:**
+Flash (קבצי swf)
+סרטוני Media Player (קבצי wmv)
+או סרטוני Silverlight (קבצי xap)
